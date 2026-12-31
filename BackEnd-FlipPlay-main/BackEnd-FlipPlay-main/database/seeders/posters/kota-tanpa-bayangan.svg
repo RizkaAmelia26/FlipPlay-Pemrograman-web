@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#0f172a"/>
+      <stop offset=".65" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#7c2d12"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#night)"/>
+  <circle cx="290" cy="142" r="56" fill="#fde68a"/>
+  <circle cx="313" cy="124" r="53" fill="#312e81"/>
+  <g fill="#111827">
+    <path d="M0 310h70v290H0Zm82-75h76v365H82Zm89 111h64v254h-64Zm77-96h67v350h-67Zm80 61h72v289h-72Z"/>
+  </g>
+  <g fill="#fbbf24" opacity=".85">
+    <path d="M98 266h12v18H98Zm26 0h12v18h-12Zm-26 39h12v18H98Zm26 0h12v18h-12Z"/>
+    <path d="M260 278h12v18h-12Zm26 0h12v18h-12Zm-26 39h12v18h-12Zm26 0h12v18h-12Z"/>
+    <path d="M24 344h12v18H24Zm26 0h12v18H50Zm-26 39h12v18H24Zm26 0h12v18H50Z"/>
+  </g>
+  <path d="M0 430 84 402l54 35 81-43 64 42 117-38v202H0Z" fill="#020617" opacity=".82"/>
+  <text x="30" y="486" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="16" letter-spacing="4">FLIPPLAY ORIGINAL</text>
+  <text x="28" y="530" fill="#fff" font-family="Arial, sans-serif" font-size="27" font-weight="700">KOTA TANPA</text>
+  <text x="28" y="568" fill="#fde68a" font-family="Arial, sans-serif" font-size="30" font-weight="700">BAYANGAN</text>
+</svg>

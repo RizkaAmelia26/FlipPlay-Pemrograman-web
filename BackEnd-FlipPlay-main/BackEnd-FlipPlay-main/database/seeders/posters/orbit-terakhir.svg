@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="space" x2="0" y2="1">
+      <stop stop-color="#020617"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="planet">
+      <stop stop-color="#bae6fd"/>
+      <stop offset=".58" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#space)"/>
+  <g fill="#e0f2fe">
+    <circle cx="50" cy="82" r="2"/><circle cx="315" cy="74" r="3"/>
+    <circle cx="355" cy="206" r="2"/><circle cx="62" cy="252" r="3"/>
+    <circle cx="119" cy="130" r="2"/><circle cx="270" cy="285" r="2"/>
+    <circle cx="342" cy="343" r="2"/><circle cx="88" cy="334" r="2"/>
+  </g>
+  <circle cx="205" cy="260" r="101" fill="url(#planet)"/>
+  <ellipse cx="205" cy="267" rx="162" ry="43" fill="none" stroke="#f0abfc" stroke-width="8" transform="rotate(-18 205 267)"/>
+  <ellipse cx="205" cy="267" rx="162" ry="43" fill="none" stroke="#fff" stroke-width="2" opacity=".65" transform="rotate(-18 205 267)"/>
+  <path d="M0 410h400v190H0Z" fill="#080b1b" opacity=".85"/>
+  <text x="32" y="474" fill="#a5f3fc" font-family="Arial, sans-serif" font-size="17" letter-spacing="5">FLIPPLAY ORIGINAL</text>
+  <text x="30" y="528" fill="#fff" font-family="Arial, sans-serif" font-size="32" font-weight="700">ORBIT</text>
+  <text x="30" y="569" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="32" font-weight="700">TERAKHIR</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="room" x2="0" y2="1">
+      <stop stop-color="#431407"/>
+      <stop offset=".58" stop-color="#9a3412"/>
+      <stop offset="1" stop-color="#1c1917"/>
+    </linearGradient>
+    <radialGradient id="lamp">
+      <stop stop-color="#fef3c7" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#room)"/>
+  <circle cx="205" cy="184" r="150" fill="url(#lamp)"/>
+  <path d="M139 245h122l-14 112H153Z" fill="#292524" stroke="#fbbf24" stroke-width="5"/>
+  <rect x="121" y="241" width="158" height="19" rx="8" fill="#57534e"/>
+  <path d="M171 225c-25-38 30-45 3-81m37 81c-25-38 30-45 3-81m35 81c-25-38 30-45 3-81" fill="none" stroke="#fef3c7" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+  <path d="M0 382h400v218H0Z" fill="#1c1917" opacity=".84"/>
+  <path d="M37 416h326" stroke="#fb923c" stroke-width="3" opacity=".7"/>
+  <text x="30" y="472" fill="#fed7aa" font-family="Arial, sans-serif" font-size="16" letter-spacing="4">FLIPPLAY ORIGINAL</text>
+  <text x="28" y="523" fill="#fff" font-family="Arial, sans-serif" font-size="27" font-weight="700">DAPUR TENGAH</text>
+  <text x="28" y="563" fill="#fdba74" font-family="Arial, sans-serif" font-size="31" font-weight="700">MALAM</text>
+</svg>
